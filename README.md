@@ -4,6 +4,8 @@ Aplicação portátil para Windows x64 para rever gravações multicâmara, sinc
 
 **[Descarregar o Video Editor Helper para Windows](https://github.com/joaoribeiro5039/Video-Editor-Helper-Releases/releases/latest)**
 
+**Utilizadores da 1.5.0** — Atualize para a versão 1.5.1 ou posterior antes de abrir o próximo projeto. O endereço de ativação mudou. Mantenha o mesmo ficheiro de licença.
+
 ## Primeira utilização
 
 1. Na página da versão, descarregue o ficheiro ZIP com o nome **VideoEditorHelper** e o sufixo **Windows-x64.zip**.
@@ -11,7 +13,7 @@ Aplicação portátil para Windows x64 para rever gravações multicâmara, sinc
 3. Abra o executável. Em **License Key Path**, escolha o ficheiro **.lic** recebido em separado. A primeira abertura de um projeto requer Internet e associa a licença ao computador utilizado.
 4. Escolha um projeto ou crie um novo. Indique a pasta dos originais e use uma subpasta por câmara.
 
-O editor envia por HTTPS o ficheiro de licença e um identificador derivado do Windows ao [serviço de ativação](https://jrdomain.duckdns.org/). Os vídeos, o áudio e os projetos ficam no computador. Durante a utilização, o editor tenta renovar a autorização a cada 15 minutos. Sem ligação, pode trabalhar até 24 horas desde a última autorização e até ao fim da licença. Para mudar de computador, contacte o administrador.
+O editor envia por HTTPS o ficheiro de licença e um identificador derivado do Windows ao [serviço de ativação](https://videoeditorhelper.duckdns.org/). Os vídeos, o áudio e os projetos ficam no computador. Durante a utilização, o editor tenta renovar a autorização a cada 15 minutos. Sem ligação, pode trabalhar até 24 horas desde a última autorização e até ao fim da licença. Para mudar de computador, contacte o administrador.
 
 ## Funcionalidades
 
