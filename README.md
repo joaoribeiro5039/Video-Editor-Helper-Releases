@@ -4,7 +4,7 @@ Aplicação portátil para Windows x64 para rever gravações multicâmara, sinc
 
 **[Descarregar o Video Editor Helper para Windows](https://github.com/joaoribeiro5039/Video-Editor-Helper-Releases/releases/latest)**
 
-**Utilizadores da 1.5.0** — Atualize para a versão 1.5.1 ou posterior antes de abrir o próximo projeto. O endereço de ativação mudou. Mantenha o mesmo ficheiro de licença.
+**Prazos de licença** — Para abrir licenças de uma semana, de um mês ou com data de fim personalizada, use a versão 1.5.2 ou posterior. As licenças anteriores continuam válidas até ao respetivo prazo. Se ainda estiver a usar a versão 1.5.0, atualize antes de abrir o próximo projeto, uma vez que o endereço do serviço de ativação mudou.
 
 ## Primeira utilização
 
