@@ -17,7 +17,7 @@ Use a versão 1.5.8 ou posterior. No site, clique em **Pedir licença gratuita**
 3. Abra o executável. Em **License Key Path**, escolha o ficheiro **.lic** recebido em separado. A primeira abertura de um projeto requer Internet e associa a licença ao computador utilizado.
 4. Escolha um projeto ou crie um novo. Indique a pasta dos originais e use uma subpasta por câmara.
 
-O editor envia por HTTPS o ficheiro de licença e um identificador derivado do Windows ao [serviço de ativação](https://videoeditorhelper.duckdns.org/). Os vídeos, o áudio e os projetos ficam no computador. Durante a utilização, o editor tenta renovar a autorização a cada 15 minutos. Sem ligação, pode trabalhar até 24 horas desde a última autorização e até ao fim da licença. Para transferir uma licença comercial, contacte o administrador.
+O editor envia por HTTPS o ficheiro de licença e um identificador derivado do Windows ao [serviço de ativação](https://videoeditorhelper.duckdns.org/). Os vídeos, o áudio e os projetos ficam no computador. O editor 1.5.9 verifica a autorização aproximadamente a cada 15 minutos. Em caso de indisponibilidade, mostra o tempo disponível offline e repete a ligação com intervalos progressivos. Sem ligação, pode trabalhar até 24 horas desde a última autorização e até ao fim da licença. Para transferir uma licença comercial, contacte o administrador.
 
 ## Funcionalidades
 
