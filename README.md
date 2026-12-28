@@ -1,33 +1,29 @@
 # Video Editor Helper
 
-Aplicação portátil para Windows x64 para rever gravações multicâmara, sincronizar vídeos pelo áudio e copiar excertos de eventos.
+Reveja as gravações de um evento, encontre o mesmo momento em várias câmaras e copie apenas o excerto que quer usar na montagem.
 
-**[Descarregar o Video Editor Helper para Windows](https://github.com/joaoribeiro5039/Video-Editor-Helper-Releases/releases/latest)**
-
-**[Pedir uma licença experimental gratuita de 15 dias](https://videoeditorhelper.duckdns.org/video-editor-helper/#experimentar)**
-
-Use a versão 1.5.8 ou posterior. No site, clique em **Pedir licença gratuita**. Guarde o ficheiro .lic e selecione-o no editor em **Escolher licença**. Os 15 dias começam na emissão. É permitida uma avaliação por computador. Durante a avaliação, pode recuperar o mesmo ficheiro no navegador usado para o pedido se mantiver o cookie da licença.
-
-**Prazos de licença** — Para abrir licenças de uma semana, de um mês ou com data de fim personalizada, use a versão 1.5.2 ou posterior. As licenças anteriores continuam válidas até ao respetivo prazo. Se ainda estiver a usar a versão 1.5.0, atualize antes de abrir o próximo projeto, uma vez que o endereço do serviço de ativação mudou.
+**[Escolher a versão para Windows ou macOS](https://jmr-software.eu/VideoEditorHelper/downloads)** · [Última versão no GitHub](https://github.com/joaoribeiro5039/Video-Editor-Helper-Releases/releases/latest) · [Avaliação gratuita de 15 dias](https://jmr-software.eu/VideoEditorHelper/#experimentar)
 
 ## Primeira utilização
 
-1. Na página da versão, descarregue o ficheiro ZIP com o nome **VideoEditorHelper** e o sufixo **Windows-x64.zip**.
-2. Extraia a pasta completa para uma localização com permissão de escrita. Mantenha a pasta `_internal` junto a `VideoEditorHelper.exe`.
-3. Abra o executável. Em **License Key Path**, escolha o ficheiro **.lic** recebido em separado. A primeira abertura de um projeto requer Internet e associa a licença ao computador utilizado.
-4. Escolha um projeto ou crie um novo. Indique a pasta dos originais e use uma subpasta por câmara.
+- **Windows x64** — Extraia o ZIP completo para uma pasta com permissão de escrita. Mantenha a pasta `_internal` junto a `VideoEditorHelper.exe` e abra o executável. O certificado é autoassinado e o Windows poderá mostrar um aviso de confiança.
+- **macOS 14 ou superior** — Escolha Apple Silicon (M1 ou posterior) ou Intel consoante o processador do Mac. Extraia o ZIP e arraste **Video Editor Helper.app** para Aplicações. Esta pré-visualização tem assinatura ad hoc e ainda não possui assinatura Developer ID nem notarização da Apple. O macOS pode impedir o arranque.
 
-O editor envia por HTTPS o ficheiro de licença e um identificador derivado do Windows ao [serviço de ativação](https://videoeditorhelper.duckdns.org/). Os vídeos, o áudio e os projetos ficam no computador. O editor 1.5.9 verifica a autorização aproximadamente a cada 15 minutos. Em caso de indisponibilidade, mostra o tempo disponível offline e repete a ligação com intervalos progressivos. Sem ligação, pode trabalhar até 24 horas desde a última autorização e até ao fim da licença. Para transferir uma licença comercial, contacte o administrador.
+Selecione o ficheiro `.lic` em **Escolher licença**. Para experimentar, peça a licença no site e guarde o ficheiro. A avaliação começa na emissão e é limitada a uma por computador. Durante a avaliação, pode recuperar o mesmo ficheiro no navegador usado para o pedido se conservar o cookie da licença.
 
-## Funcionalidades
+A primeira abertura de um projeto requer Internet e associa a licença ao computador. A aplicação envia por HTTPS a licença e um identificador do equipamento ao serviço de ativação. Os vídeos, o áudio e os projetos ficam no computador. A verificação ocorre a cada 15 minutos. Sem ligação, pode trabalhar até 24 horas desde a última autorização e dentro da validade da licença. [Pedir transferência de uma licença comercial](https://jmr-software.eu/VideoEditorHelper/contact?topic=transfer).
 
-- Até oito câmaras em simultâneo e reprodução direta dos originais.
-- Sincronização por áudio, ajustes manuais e zoom com a roda do rato na timeline.
-- Seleção de um intervalo para copiar apenas um excerto em MP4.
-- Modo Help disponível no botão **?**.
+## Como rever o evento
+
+1. Crie um projeto e indique a pasta dos originais com uma subpasta por câmara.
+2. Percorra a timeline e use a roda do rato para ampliar a zona que quer rever. A grelha não tem um limite fixo de câmaras. A reprodução em simultâneo depende do equipamento e dos vídeos.
+3. Alinhe os vídeos sobrepostos por áudio ou ajuste o tempo manualmente. Clique numa câmara para a ampliar e acompanhar os restantes ângulos em baixo.
+4. Ajuste o início e o fim do recorte. Confirme a seleção, escolha **Copiar vídeo** e cole o MP4 numa pasta com **Ctrl+V** no Windows ou **⌘V** no Mac.
+
+O botão **?** ativa as explicações dos controlos. [Ver o guia](https://jmr-software.eu/VideoEditorHelper/guide) · [Enviar uma sugestão](https://jmr-software.eu/VideoEditorHelper/suggestions) · [Suporte](https://jmr-software.eu/VideoEditorHelper/contact)
 
 ## Atualização e verificação
 
-Guarde uma cópia da pasta `Projetos` antes de atualizar e coloque-a junto ao novo executável. Os ficheiros originais devem permanecer acessíveis.
+Feche o editor antes de atualizar. No Windows, guarde uma cópia da pasta `Projetos` e coloque-a junto ao novo executável. No Mac, os projetos ficam em `~/Library/Application Support/Video Editor Helper/Projetos`. Mantenha os originais acessíveis nos mesmos caminhos.
 
-A assinatura do executável usa um certificado autoassinado, pelo que o Windows poderá mostrar um aviso de confiança. Cada versão inclui o certificado público e a soma SHA-256 do ZIP. Os arquivos automáticos “Source code” contêm apenas esta documentação.
+A soma SHA-256 de cada ZIP está disponível num ficheiro separado para verificação. A versão Windows também disponibiliza o certificado público. Os arquivos automáticos “Source code” contêm apenas esta documentação.
